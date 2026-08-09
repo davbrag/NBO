@@ -4,19 +4,23 @@
     box-sizing: border-box;
     font-family: 'Quicksand', sans-serif;
 
+
 }
 
 body {
     background: linear-gradient(135deg, #5a43db, #ffffff);
     text-align: center;
     flex-direction: column;
-
+    overflow-x: hidden;
+    padding: 0 16px;
 
 }
 
 img {
     max-width: 100%;
     height: auto;
+    margin: 10px auto 20px;
+    display: block;
     background-image: url('../img/Bamdeiras.webp');
     background-image: url('../Codigos/imagens/Atividades.jpg');
     background-image: url('../Codigos/imagens/Barracas.jpg');
@@ -30,9 +34,17 @@ img {
 .logo {
     position: relative;
     transition: opacity 0.8s ease;
-    right: 20px;
-    text-align: right;
-    margin: 30px
+    flex: 20;
+    right: 0;
+    text-align: center;
+    margin: 30px auto;
+}
+
+.logo img {
+    width: min(240px, 70vw)!important;
+    height: min(240px, 70vw) !important;
+    border-radius: 65% !important;
+    object-fit: cover;
 }
 
 
@@ -47,6 +59,7 @@ img {
     list-style: none;
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
@@ -64,8 +77,7 @@ img {
 }
 
 .boasvindas {
-    margin-left: 50px;
-    margin-top: 60px;
+    margin: 60px 0 0;
     font-size: 24px;
     font-weight: bold;
     text-align: center;
@@ -74,7 +86,8 @@ img {
 .boasvindas h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: #ffffff;
-    font-size: 60px;
+    font-size: 3rem;
+    line-height: 1.2;
     flex: 110%;
     /* estilos para h1 dentro de .boasvindas */
 }
@@ -93,22 +106,16 @@ img {
 }
 
 .quemsomos p {
-    text-align: center;
-    justify-content: left;
-    margin-left: 100px;
-    margin-right: 100px;
-    margin-bottom: 20px;
     text-align: justify;
+    margin: 0 20px 20px;
+    line-height: 1.6;
 
 }
 
 .historia p {
-    text-align: center;
-    justify-content: left;
-    margin-left: 100px;
-    margin-right: 100px;
     text-align: justify;
-
+    margin: 0 20px 20px;
+    line-height: 1.6;
 
 }
 
@@ -138,9 +145,8 @@ img {
 
 .redesSociais p {
     text-align: left;
-    margin-left: 70px;
+    margin: 0 20px 5px;
     justify-content: space-around;
-    margin-bottom: 5px;
 }
 
 .redesSociais ul {
@@ -188,4 +194,73 @@ section {
     filter: blur(0px);
     transition: all 1s;
 
+}
+
+.fotosBandeira img,
+.fotosAtividades img,
+.fotosEspecialidades img,
+.fotosesantidas img,
+.Fotos-campori img {
+    width: min(100%, 500px) !important;
+    height: auto !important;
+    margin: 10px auto 20px;
+}
+
+@media (max-width: 768px) {
+    .menu ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .boasvindas {
+        margin-top: 30px;
+    }
+
+    .boasvindas h1 {
+        font-size: 1.6rem;
+    }
+
+    .boasvindas h3 {
+        font-size: 1.3rem;
+    }
+
+    .quemsomos p,
+    .historia p,
+    .redesSociais p {
+        margin-left: 10px;
+        margin-right: 10px;
+        text-align: left;
+    }
+
+    .redesSociais ul {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    .redesSociais p {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 0 12px;
+    }
+
+    .boasvindas h1 {
+        font-size: 1.4rem;
+    }
+
+    .boasvindas h3 {
+        font-size: 1.1rem;
+    }
+
+    .logo img {
+        width: min(180px, 70vw) !important;
+        height: min(180px, 70vw) !important;
+    }
 }
