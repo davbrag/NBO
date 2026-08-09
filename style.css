@@ -17,16 +17,15 @@ body {
 }
 
 img {
-    max-width: 100%;
+
     height: auto;
     margin: 10px auto 20px;
-    display: block;
-    background-image: url('../img/Bamdeiras.webp');
-    background-image: url('../Codigos/imagens/Atividades.jpg');
-    background-image: url('../Codigos/imagens/Barracas.jpg');
-    background-image: url('../Codigos/imagens/classes1-min.jpg');
-    background-image: url('../Codigos/imagens/em-formacao.jpg');
-    background-image: url('../Codigos/imagens/logo-4.0.png');
+    background-image: url('../public/Bamdeiras.webp');
+    background-image: url('../public/Atividades.jpg');
+    background-image: url('../public/Barracas.jpg');
+    background-image: url('../public/classes1-min.jpg');
+    background-image: url('../public/em-formacao.jpg');
+    background-image: url('../public/logo-4.0.png');
 
 }
 
@@ -35,15 +34,16 @@ img {
     position: relative;
     transition: opacity 0.8s ease;
     flex: 20;
-    right: 0;
+    right: 20px;
     text-align: center;
-    margin: 30px auto;
+    margin: 30px;
 }
 
 .logo img {
-    width: min(240px, 70vw)!important;
-    height: min(240px, 70vw) !important;
-    border-radius: 65% !important;
+    width: min(240px, 70vw);
+    height: min(240px, 70vw);
+    border-radius: 65%;
+    margin-top: 70px;
     object-fit: cover;
 }
 
@@ -77,7 +77,7 @@ img {
 }
 
 .boasvindas {
-    margin: 60px 0 0;
+    margin: 70px 0 0;
     font-size: 24px;
     font-weight: bold;
     text-align: center;
@@ -86,17 +86,16 @@ img {
 .boasvindas h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: #ffffff;
-    font-size: 3rem;
+    font-size: 4rem;
     line-height: 1.2;
     flex: 110%;
-    /* estilos para h1 dentro de .boasvindas */
+
 }
 
 .boasvindas h3 {
     font-family: 'Dancing Script', cursive;
     color: #ffffff;
-    font-size: 30px;
-    /* estilos para h3 dentro de .boasvindas */
+    font-size: 2rem;
 }
 
 .boasvindas i {
@@ -131,7 +130,7 @@ img {
 
 .redesSociais h1 {
     text-align: center;
-    font-size: 30px;
+    font-size: 2rem;
     text-transform: bold;
     margin-bottom: 10px;
     color: #000000;
@@ -139,7 +138,7 @@ img {
 }
 
 .redesSociais h3 {
-    font-size: 15px;
+    font-size: 1.25rem;
     color: #2d2c2c;
 }
 
@@ -170,16 +169,17 @@ img {
 .redesSociais a:hover {
     color: #390ae4;
 }
+
 .encontre {
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 
 }
-.encontre a{
+
+.encontre a {
     color: red;
     text-decoration: none;
-
-    
 }
+
 section {
     opacity: 0;
     min-height: 5vh;
@@ -208,12 +208,20 @@ section {
 
 @media (max-width: 768px) {
     .menu ul {
-        flex-direction: column;
+        flex-direction: row;
+        flex-wrap: nowrap;
         gap: 10px;
+        overflow-x: auto;
+        padding: 0 4px;
+    }
+
+    .menu li {
+        flex-shrink: 0;
     }
 
     .menu a {
         font-size: 14px;
+        white-space: nowrap;
     }
 
     .boasvindas {
