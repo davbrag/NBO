@@ -76,4 +76,4 @@ reducedMotion.addEventListener('change', () => {
 resizeStarfield();
 
 document.getElementById("stars").innerHTML=
-'<i class="fa-solid fa-star"></i>'.repeat(6);
+'<i class="fa-solid fa-star"></i>'.repeat(5);
